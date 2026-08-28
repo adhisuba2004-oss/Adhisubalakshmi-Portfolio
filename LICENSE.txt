@@ -1,0 +1,8 @@
+
+### One important correction
+
+I intentionally **didn't add technologies or projects that aren't currently part of the portfolio we created**. Your README should describe what is actually in the repository, rather than making it look artificially bigger.
+
+Once you've pasted this, your GitHub repository will have a much more professional first impression.
+
+**Next, we should make your GitHub repository itself look polished** — repository description, topics, README preview, and then connect it properly to Netlify.
